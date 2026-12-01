@@ -7191,28 +7191,6 @@
   "findspot_raw": "Quercus, 317, 26–32"
  },
  {
-  "id": 821,
-  "literature_id": "25081",
-  "year": 2017,
-  "authors": "O'Bryhim, J.R. & Parsons, E.C.M. & Lance, S.L. (2017)",
-  "title": "Forensic species identification of elasmobranch products sold in Costa Rican markets.",
-  "journal": "Fisheries Research",
-  "doi": "10.1016/j.fishres.2016.08.020",
-  "priority_group": 1,
-  "last_status": "needs_library",
-  "notes": "",
-  "oa_status": "green",
-  "oa_url": "https://www.osti.gov/biblio/1436884",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "Fisheries Research",
-  "publisher": "Elsevier",
-  "cascade_stage": "needs_library",
-  "cascade_checked": true,
-  "findspot_raw": "Fisheries Research, 186(1), 144–150",
-  "prior_false_dl": "a different paper was sent under this reference; check the title and authors"
- },
- {
   "id": 825,
   "literature_id": "25211",
   "year": 2017,
@@ -22120,28 +22098,6 @@
   "findspot_raw": "Book of Abstracts 17th European Elasmobranch Association Conference 2013, Plymouth University, UK: 75"
  },
  {
-  "id": 1622,
-  "literature_id": "23245",
-  "year": 2013,
-  "authors": "Guzman, A.F. & Meraz Munguia, M.A. (2013)",
-  "title": "Vertebrados condrictios de la colección del Laboratorio de Ecología de la Escuela Nacional de Ciencias Biológicas, Instituto Politécnico Nacional, México [Chondrichthyan specimens housed at the Coleccion del Laboratorio de Ecologia of the Escuela Nacional de Ciencias Biologicas, Instituto Politecnic",
-  "journal": "CICIMAR Oceanides",
-  "doi": "10.37543/oceanides.v28i2.126",
-  "priority_group": 4,
-  "last_status": "needs_library",
-  "notes": "",
-  "oa_status": "hybrid",
-  "oa_url": "https://doi.org/10.37543/oceanides.v28i2.126",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "CICIMAR Oceanides",
-  "publisher": "Centro Interdisciplinario de Ciencias Marinas",
-  "cascade_stage": "needs_library",
-  "cascade_checked": true,
-  "findspot_raw": "CICIMAR Oceanides, 28(2), 41–60",
-  "doi_source": "crossref_recovery_2026-09"
- },
- {
   "id": 1623,
   "literature_id": "19345",
   "year": 2013,
@@ -34126,28 +34082,6 @@
   "cascade_checked": true,
   "findspot_raw": "Journal of the Acoustical Society of America, 129(4), Article 2472",
   "triage": "conference_abstract"
- },
- {
-  "id": 2286,
-  "literature_id": "14453",
-  "year": 2011,
-  "authors": "Sleeman, J.C. & Meekan, M.G. & Wilson, S.G. & Polovina, J.J. & Stevens, J.D. & Boggs, G.S. & Bradshaw, C.J.A. (2011)",
-  "title": "Corrigendum to \"To go or not to go with the flow: Environmental influences on whale shark movement patterns\" [J. Exp. Mar. Biol. Ecol. 390 (2010) 84-98]",
-  "journal": "Journal of Experimental Marine Biology and Ecology",
-  "doi": "10.1016/j.jembe.2010.10.009",
-  "priority_group": 2,
-  "last_status": "needs_library",
-  "notes": "HTTP 403",
-  "oa_status": "closed",
-  "oa_url": "",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "Journal of Experimental Marine Biology and Ecology",
-  "publisher": "Elsevier",
-  "cascade_stage": "needs_library",
-  "cascade_checked": true,
-  "findspot_raw": "Journal of Experimental Marine Biology and Ecology, 396(2), 255",
-  "prior_false_dl": "a correction notice was sent; we need the article itself"
  },
  {
   "id": 2287,
@@ -69257,8 +69191,7 @@
   "publisher": "Unknown publisher",
   "cascade_stage": "needs_library",
   "cascade_checked": true,
-  "findspot_raw": "In Makhlina, M. Kh., Alekseev, A. S., Goreva, N. V., Gorjunova, R. V., Isakova, T. N., Kos­sovaya, O. L., Lazarev, S. S., Lebedev, O. A. and Shkolin, A. A. (Eds.), Srednij karbon Moskovskoy sineklizy(yuzhnaya chast'). Tom 2. Paleontologicheskaya kharakteristika, p. 196–201.(Nauchnyj mir), Moscow. [In Russian.]",
-  "prior_false_dl": "a different paper was sent under this reference; check the title and authors"
+  "findspot_raw": "In Makhlina, M. Kh., Alekseev, A. S., Goreva, N. V., Gorjunova, R. V., Isakova, T. N., Kos­sovaya, O. L., Lazarev, S. S., Lebedev, O. A. and Shkolin, A. A. (Eds.), Srednij karbon Moskovskoy sineklizy(yuzhnaya chast'). Tom 2. Paleontologicheskaya kharakteristika, p. 196–201.(Nauchnyj mir), Moscow. [In Russian.]"
  },
  {
   "id": 4414,
@@ -84315,7 +84248,7 @@
   "doi": "",
   "priority_group": 1,
   "last_status": "needs_library",
-  "notes": "",
+  "notes": "Duplicate of literature_id 6787 (same title, same PDF).",
   "oa_status": "unknown",
   "oa_url": "",
   "oa_host_type": "",
@@ -84323,7 +84256,8 @@
   "journal_clean": "Phelsuma",
   "publisher": "Unknown publisher",
   "cascade_stage": "needs_library",
-  "cascade_checked": true
+  "cascade_checked": true,
+  "merged_into": "6787"
  },
  {
   "id": 5260,
@@ -87851,8 +87785,7 @@
   "journal_clean": "Esaulova",
   "publisher": "Unknown publisher",
   "cascade_stage": "needs_library",
-  "cascade_checked": true,
-  "prior_false_dl": "the supplementary material was sent; we need the article itself"
+  "cascade_checked": true
  },
  {
   "id": 5450,
@@ -90005,8 +89938,7 @@
   "journal_clean": "W. Fischer",
   "publisher": "Unknown publisher",
   "cascade_stage": "needs_library",
-  "cascade_checked": true,
-  "prior_false_dl": "a different paper was sent under this reference; check the title and authors"
+  "cascade_checked": true
  },
  {
   "id": 5569,
@@ -109828,27 +109760,6 @@
   "cascade_checked": true,
   "findspot_raw": "Perspectives in Biology and Medicine, 30: 486–489",
   "doi_source": "crossref_nearmiss_review_2026-09-14"
- },
- {
-  "id": 6779,
-  "literature_id": "13599",
-  "year": 1987,
-  "authors": "Detrich, W.H. & Prasad, V. & Luduena, R.F. (1987)",
-  "title": "Cold-stable microtubules from Antarctic fishes contain unique alpha tubulins.",
-  "journal": "Journal of Biological Chemistry",
-  "doi": "10.1016/s0021-9258(18)47572-2",
-  "priority_group": 4,
-  "last_status": "needs_library",
-  "notes": "",
-  "oa_status": "hybrid",
-  "oa_url": "https://doi.org/10.1016/s0021-9258(18)47572-2",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "Journal of Biological Chemistry",
-  "publisher": "Elsevier",
-  "cascade_stage": "needs_library",
-  "cascade_checked": true,
-  "findspot_raw": "Journal of Biological Chemistry, 262(17), 8360–8366"
  },
  {
   "id": 6780,
@@ -134284,27 +134195,6 @@
   "cascade_checked": true
  },
  {
-  "id": 8199,
-  "literature_id": "8399",
-  "year": 1975,
-  "authors": "Fänge, R. & Johansson-Sjöbeck, M.L. (1975)",
-  "title": "The effect of splenectomy on the hematology and on the activity of delta-aminolevulinic acid dehydratase (ALA-D) in hemopoietic tissues of the dogfish, Scyliorhinus canicula (Elasmobranchii).",
-  "journal": "Comparative Biochemistry and Physiology – Part A",
-  "doi": "10.1016/S0300-9629(75)80002-8",
-  "priority_group": 3,
-  "last_status": "needs_library",
-  "notes": "",
-  "oa_status": "closed",
-  "oa_url": "",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "Comparative Biochemistry and Physiology – Part A",
-  "publisher": "Elsevier",
-  "cascade_stage": "needs_library",
-  "cascade_checked": true,
-  "findspot_raw": "Comparative Biochemistry and Physiology – Part A, Physiology, 52(4), 577–580"
- },
- {
   "id": 8201,
   "literature_id": "2882",
   "year": 1975,
@@ -134384,27 +134274,6 @@
   "publisher": "Unknown publisher",
   "cascade_stage": "needs_library",
   "cascade_checked": true
- },
- {
-  "id": 8205,
-  "literature_id": "8319",
-  "year": 1975,
-  "authors": "Hansen, D. (1975)",
-  "title": "Evidence of a gastrin-like substance in Rhinobatus productus.",
-  "journal": "Comparative Biochemistry and Physiology – Part C",
-  "doi": "10.1016/0306-4492(75)90014-3",
-  "priority_group": 3,
-  "last_status": "needs_library",
-  "notes": "",
-  "oa_status": "closed",
-  "oa_url": "",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "Comparative Biochemistry and Physiology – Part C",
-  "publisher": "Elsevier",
-  "cascade_stage": "needs_library",
-  "cascade_checked": true,
-  "findspot_raw": "Comparative Biochemistry and Physiology – Part C, Comparative Pharmacology, 52(1), 61–63"
  },
  {
   "id": 8206,
@@ -156251,27 +156120,6 @@
   "findspot_raw": "Jena 1939"
  },
  {
-  "id": 9485,
-  "literature_id": "24969",
-  "year": 1940,
-  "authors": "Abramowitz, A.A. & Hisaw, P.L. & Boet-Tiger, E. & Papandrea, D.N. (1940)",
-  "title": "The origin of the diabeto-genic hormone in the dogfish.",
-  "journal": "Biological Bulletin, 78(2), 189–201",
-  "doi": "10.2307/1537772",
-  "priority_group": 3,
-  "last_status": "needs_library",
-  "notes": "Added by SR sync. PDF URL: ",
-  "oa_status": "green",
-  "oa_url": "https://www.biodiversitylibrary.org/partpdf/38732",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "",
-  "publisher": "JSTOR",
-  "cascade_stage": "needs_library",
-  "cascade_checked": true,
-  "findspot_raw": "Biological Bulletin, 78(2), 189–201"
- },
- {
   "id": 9486,
   "literature_id": "35508",
   "year": 2025,
@@ -167206,29 +167054,6 @@
   "findspot_raw": "Geognotische Beschreibung Bayern, 2: VIII + 968 p. Gotha(J. PERTHES)."
  },
  {
-  "id": 10319,
-  "literature_id": "11755",
-  "year": 1880,
-  "authors": "Günther, A. (1880)",
-  "title": "Report on the shore fishes procured during the voyage of H. M. S. Challenger in the years 1873-1876.",
-  "journal": "Zoology, 1(6), 1–82",
-  "doi": "10.5962/bhl.title.51598",
-  "priority_group": 3,
-  "last_status": "needs_library",
-  "notes": "Added by SR sync. PDF URL: https://www.19thcenturyscience.org/HMSC/HMSC-Reports/Zool-06/htm/doc.html",
-  "oa_status": "green",
-  "oa_url": "https://www.biodiversitylibrary.org/item/109847",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "",
-  "publisher": "Biodiversity Heritage Library",
-  "cascade_stage": "needs_library",
-  "cascade_checked": true,
-  "findspot_raw": "Zoology, 1(6), 1–82",
-  "doi_source": "crossref_recovery_2026-09",
-  "acquisition_route": "bhl"
- },
- {
   "id": 10320,
   "literature_id": "26661",
   "year": 1880,
@@ -167925,27 +167750,6 @@
   "cascade_stage": "needs_library",
   "cascade_checked": true,
   "findspot_raw": "Bulletin of the United States Fish Commission, 9, 371–390"
- },
- {
-  "id": 10374,
-  "literature_id": "35256",
-  "year": 2025,
-  "authors": "Hernández–Gómez, R.E. & Valenzuela–Córdoba, I. & Pérez–Jiménez, J.C. & Mendoza-Carranza, M. (2025)",
-  "title": "First record and range extension into freshwater habitats of the Atlantic stingray Hypanus sabinus (Lesueur, 1824) in southeastern Mexico.",
-  "journal": "Regional Studies in Marine Science, 91, Article 104588",
-  "doi": "10.1016/j.rsma.2025.104588",
-  "priority_group": 3,
-  "last_status": "needs_library",
-  "notes": "Added by SR sync. PDF URL: https://www.sciencedirect.com/science/article/pii/S2352485525005791/pdfft?md5=8c595a13464606d66e8903675ceb9f07&pid=1-s2.0-S2352485525005791-main.pdf",
-  "oa_status": "closed",
-  "oa_url": "",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "",
-  "publisher": "Elsevier",
-  "cascade_stage": "needs_library",
-  "cascade_checked": true,
-  "findspot_raw": "Regional Studies in Marine Science, 91, Article 104588"
  },
  {
   "id": 10376,
@@ -173178,7 +172982,8 @@
   "publisher": "Elsevier",
   "cascade_stage": "needs_library",
   "cascade_checked": true,
-  "findspot_raw": "Biological Conservation, 315, Article 111706"
+  "findspot_raw": "Biological Conservation, 315, Article 111706",
+  "prior_false_dl": "the bioRxiv preprint was sent; we need the published article"
  },
  {
   "id": 10743,
@@ -176685,7 +176490,8 @@
   "cascade_checked": true,
   "findspot_raw": "Anales de la Sociedad Española de Historia Natural, 5, 373–404",
   "doi_source": "crossref_nearmiss_review_2026-09-14",
-  "acquisition_route": "bhl"
+  "acquisition_route": "bhl",
+  "prior_false_dl": "Parte primera (Anales 4: 75-161, record 1924) was sent; we need Parte III (Anales 5: 373-404)"
  },
  {
   "id": 10994,
@@ -179337,27 +179143,6 @@
   "cascade_stage": "needs_library",
   "cascade_checked": true,
   "findspot_raw": "Transactions of the Pacific Committee of the Academy of Sciences of the U.S.S.R (=Trudy Tikhookeanskogo komiteta), 2, 1–176"
- },
- {
-  "id": 11173,
-  "literature_id": "8770",
-  "year": 1948,
-  "authors": "Schmidt, W.J. (1948)",
-  "title": "Polarisationsoptische Untersuchung schmelzartiger Aussenschichten des Zahnbeins von Fischen. III. Das Durodentin von Myliobatis.",
-  "journal": "Cell and Tissue Research, 34(2), 165–178",
-  "doi": "10.1007/BF00343043",
-  "priority_group": 3,
-  "last_status": "needs_library",
-  "notes": "Added by SR sync. PDF URL: ",
-  "oa_status": "closed",
-  "oa_url": "",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "",
-  "publisher": "Springer",
-  "cascade_stage": "needs_library",
-  "cascade_checked": true,
-  "findspot_raw": "Cell and Tissue Research, 34(2), 165–178"
  },
  {
   "id": 11174,
@@ -188977,7 +188762,7 @@
   "doi_source": "crossref_recovery_2026-09",
   "cascade_stage": "needs_library",
   "cascade_checked": true,
-  "prior_false_dl": "the supplementary materials were sent; we need the article (Fishery Bulletin 124: 71-84)"
+  "prior_false_dl": "the supplementary materials were sent (their DOI ends .1s); we need the article, DOI 10.7755/fb.124.3.1"
  },
  {
   "id": 12152,
@@ -190274,27 +190059,6 @@
   "notes": "Re-opened 2026-09-26: its library file turned out to be another paper in the same series (the filename truncation hid the part number). Never actually held."
  },
  {
-  "literature_id": "33780",
-  "title": "7 | Regional Overviews, Central America And The Caribbean, Navassa Island",
-  "authors": "Talwar, B. (2024)",
-  "year": 2024,
-  "journal": "In R.W. Jabado",
-  "journal_clean": "",
-  "doi": "10.59216/ssg.gsrsrc.2024",
-  "publisher": "IUCN SSC Shark Specialist Group",
-  "oa_status": "unknown",
-  "oa_url": "",
-  "oa_host_type": "",
-  "oa_license": "",
-  "priority_group": "C",
-  "cascade_checked": false,
-  "cascade_stage": "needs_library",
-  "last_status": "needs_library",
-  "findspot_raw": "In R.W. Jabado",
-  "id": null,
-  "notes": "Re-opened 2026-09-26: its library file turned out to be another paper in the same series (the filename truncation hid the part number). Never actually held."
- },
- {
   "literature_id": "3693",
   "title": "Deep water skates of Madagascar. Part 2. Rajidae. Gurgesiella (Fenestraja) maceachrani sp. n.",
   "authors": "Séret, B. (1989)",
@@ -190805,13 +190569,14 @@
   "doi": "",
   "priority_group": 3,
   "last_status": "needs_library",
-  "notes": "The whole volume is held in database/book_chapter_staging/ (volume_de_Rochebrune.1883...), awaiting splitting.",
+  "notes": "The whole volume is held in database/book_chapter_staging/ (volume_de_Rochebrune.1883...), awaiting splitting. Duplicate of literature_id 10337 (same title, same PDF).",
   "oa_status": "unknown",
   "oa_url": "",
   "oa_host_type": "",
   "oa_license": "",
   "journal_clean": "",
-  "publisher": ""
+  "publisher": "",
+  "merged_into": "10337"
  },
  {
   "id": 10472,
@@ -191918,13 +191683,14 @@
   "doi": "",
   "priority_group": 3,
   "last_status": "sr_sync_new",
-  "notes": "Added by SR sync. PDF URL: ",
+  "notes": "Added by SR sync. PDF URL:  Duplicate of literature_id 4798 (same title, same PDF).",
   "oa_status": "unknown",
   "oa_url": "",
   "oa_host_type": "",
   "oa_license": "",
   "journal_clean": "",
-  "publisher": ""
+  "publisher": "",
+  "merged_into": "4798"
  },
  {
   "id": 9354,
@@ -191954,13 +191720,14 @@
   "doi": "",
   "priority_group": 3,
   "last_status": "sr_sync_new",
-  "notes": "Added by SR sync. PDF URL: https://www.academia.edu/1424478",
+  "notes": "Added by SR sync. PDF URL: https://www.academia.edu/1424478 Duplicate of literature_id 9199 (same title, same PDF).",
   "oa_status": "unknown",
   "oa_url": "",
   "oa_host_type": "",
   "oa_license": "",
   "journal_clean": "",
-  "publisher": ""
+  "publisher": "",
+  "merged_into": "9199"
  },
  {
   "id": 9358,
@@ -192050,7 +191817,8 @@
   "oa_host_type": "",
   "oa_license": "",
   "journal_clean": "",
-  "publisher": "Universidad Nacional Autonoma de Mexico"
+  "publisher": "Universidad Nacional Autonoma de Mexico",
+  "prior_false_dl": "Table S1 (supplementary material) was sent; we need the article itself"
  },
  {
   "id": 9364,
@@ -192122,7 +191890,8 @@
   "oa_host_type": "",
   "oa_license": "",
   "journal_clean": "",
-  "publisher": "Wiley"
+  "publisher": "Wiley",
+  "prior_false_dl": "a Research Square preprint with a different title was sent; we need the published article"
  },
  {
   "id": 9370,
@@ -201134,14 +200903,14 @@
   "doi": "10.1016/j.toxicon.2005.03.026",
   "priority_group": 3,
   "last_status": "needs_pdf",
-  "notes": "Reopened 2026-11-13: in the corpus with no PDF and was not on the list.",
+  "notes": "Reopened 2026-11-13: in the corpus with no PDF and was not on the list. Duplicate of literature_id 11094 (same title, same PDF).",
   "oa_status": "unknown",
   "oa_url": "",
   "oa_host_type": "",
   "oa_license": "",
   "journal_clean": "",
   "publisher": "Elsevier",
-  "prior_false_dl": "a correction notice was sent; we need the article itself"
+  "merged_into": "11094"
  },
  {
   "id": 12820,
@@ -204976,24 +204745,6 @@
   "oa_license": "",
   "journal_clean": "",
   "publisher": ""
- },
- {
-  "id": 13052,
-  "literature_id": "17191",
-  "year": 2012,
-  "authors": "Lang, A.W. & Habegger, M.L. & Motta, P.J. (2012)",
-  "title": "Shark Skin Drag Reduction.",
-  "journal": "Encyclopedia of Nanotechnology. B. Bhushan(editor). Berlin: Springer",
-  "doi": "10.1007/978-90-481-9751-4_266",
-  "priority_group": 3,
-  "last_status": "needs_pdf",
-  "notes": "Reopened 2026-11-13: in the corpus with no PDF and was not on the list.",
-  "oa_status": "unknown",
-  "oa_url": "",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "",
-  "publisher": "Springer"
  },
  {
   "id": 13055,
@@ -212592,24 +212343,6 @@
   "publisher": ""
  },
  {
-  "id": 13535,
-  "literature_id": "27418",
-  "year": 2019,
-  "authors": "Kousteni, V. & Dogrammatzi, A. (2019)",
-  "title": "First morphologically and molecularly confirmed record of the rare sandy skate Leucoraja circularis (Couch, 1838) in Argolikos Gulf (central Aegean Sea).",
-  "journal": "In New Mediterranean Biodiversity Records(April",
-  "doi": "10.12681/mms.19609",
-  "priority_group": 3,
-  "last_status": "needs_pdf",
-  "notes": "Reopened 2026-11-13: in the corpus with no PDF and was not on the list.",
-  "oa_status": "unknown",
-  "oa_url": "",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "",
-  "publisher": "National Documentation Centre (EKT)"
- },
- {
   "id": 13538,
   "literature_id": "27563",
   "year": 2019,
@@ -213453,7 +213186,8 @@
   "oa_host_type": "",
   "oa_license": "",
   "journal_clean": "",
-  "publisher": "Wiley"
+  "publisher": "Wiley",
+  "prior_false_dl": "a one-page abstract was sent; we need the full paper"
  },
  {
   "id": 13595,
@@ -213508,24 +213242,6 @@
   "oa_license": "",
   "journal_clean": "",
   "publisher": "Schweizerbart"
- },
- {
-  "id": 13598,
-  "literature_id": "29099",
-  "year": 2020,
-  "authors": "O'Shea, O.R. & Meadows, M.H. & Wrigglesworth, E.E. & Newton, J. & Hawkes, L.A. (2020)",
-  "title": "Novel insights into the diet of southern stingrays and Caribbean whiptail rays.",
-  "journal": "Marine Ecology Progress Series",
-  "doi": "10.3354/meps13529",
-  "priority_group": 3,
-  "last_status": "needs_pdf",
-  "notes": "Reopened 2026-11-13: in the corpus with no PDF and was not on the list.",
-  "oa_status": "unknown",
-  "oa_url": "",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "",
-  "publisher": "Inter-Research"
  },
  {
   "id": 13599,
@@ -214102,24 +213818,6 @@
   "oa_license": "",
   "journal_clean": "",
   "publisher": "Springer"
- },
- {
-  "id": 13647,
-  "literature_id": "30160",
-  "year": 2021,
-  "authors": "O'Farrell, H.B. & Babcock, E.A. (2021)",
-  "title": "Shortfin mako hot sets - Defining high bycatch conditions as a basis for bycatch mitigation.",
-  "journal": "Fisheries Research",
-  "doi": "10.1016/j.fishres.2021.106123",
-  "priority_group": 3,
-  "last_status": "needs_pdf",
-  "notes": "Reopened 2026-11-13: in the corpus with no PDF and was not on the list.",
-  "oa_status": "unknown",
-  "oa_url": "",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "",
-  "publisher": "Elsevier"
  },
  {
   "id": 13648,
@@ -215451,7 +215149,8 @@
   "oa_host_type": "",
   "oa_license": "",
   "journal_clean": "",
-  "publisher": "Wiley"
+  "publisher": "Wiley",
+  "prior_false_dl": "the bioRxiv preprint (10.1101/2022.08.25.505299) was sent; we need the published article"
  },
  {
   "id": 13741,
@@ -216477,7 +216176,8 @@
   "oa_host_type": "",
   "oa_license": "",
   "journal_clean": "",
-  "publisher": "Elsevier"
+  "publisher": "Elsevier",
+  "prior_false_dl": "the EcoEvoRxiv preprint was sent; we need the Biological Conservation article"
  },
  {
   "id": 13815,
@@ -216964,43 +216664,6 @@
   "oa_license": "",
   "journal_clean": "",
   "publisher": ""
- },
- {
-  "id": 13849,
-  "literature_id": "33741",
-  "year": 2024,
-  "authors": "Jabado, R.W. (2024)",
-  "title": "1 | Introduction",
-  "journal": "In R.W. Jabado",
-  "doi": "10.59216/ssg.gsrsrc.2024",
-  "priority_group": 3,
-  "last_status": "needs_pdf",
-  "notes": "Reopened 2026-11-13: in the corpus with no PDF and was not on the list.",
-  "oa_status": "unknown",
-  "oa_url": "",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "",
-  "publisher": "IUCN SSC Shark Specialist Group",
-  "prior_false_dl": "a different paper was sent under this reference; check the title and authors"
- },
- {
-  "id": 13850,
-  "literature_id": "33762",
-  "year": 2024,
-  "authors": "Sosa-Nishizaki, O. & Espinoza, M. (2024)",
-  "title": "7 | Regional Overviews, Central America And The Caribbean, Regional introduction",
-  "journal": "In R.W. Jabado",
-  "doi": "10.59216/ssg.gsrsrc.2024",
-  "priority_group": 3,
-  "last_status": "needs_pdf",
-  "notes": "Reopened 2026-11-13: in the corpus with no PDF and was not on the list.",
-  "oa_status": "unknown",
-  "oa_url": "",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "",
-  "publisher": "IUCN SSC Shark Specialist Group"
  },
  {
   "id": 13855,
@@ -217613,24 +217276,6 @@
   "oa_license": "",
   "journal_clean": "",
   "publisher": "Wiley"
- },
- {
-  "id": 13912,
-  "literature_id": "35764",
-  "year": 2026,
-  "authors": "Crobe, V. & Ferretti, F. & Iacovelli, M.V. & Cilli, E. & Ferrari, A. & Cariani, A. & Bergonzini, C. & Leone, A. & Ariño, A.H. & Bellia, E. & Benocci, A. & Borg, J.J. & Breda, M. & Bressi, N. & Bueloni, E. & Castiglia, R. & Farina, S. & Ghiraldi, L. & Guioli, S. & Improta, R. & Insacco, G. & Brutto, S.L. & Lodovici, O. & Maretti, S. & Nicolosi, P. & Nocita, A. & Podestà, M. & Quesada, J. & Salmaso, R. & Schiaparelli, S. & Serena, F. & Stancher, G. & Sprem, J.S. & Vianello, C. & Zanata, G. & Zava, B. & Tinti, F. (2026)",
-  "title": "Revisiting historical diversity of sawfishes (Pristidae) in the Mediterranean Sea using natural history collections.",
-  "journal": "Zoological Journal of The Linnean Society, 206(2), Article zlag023",
-  "doi": "10.1093/zoolinnean/zlag023",
-  "priority_group": 3,
-  "last_status": "needs_pdf",
-  "notes": "Reopened 2026-11-13: in the corpus with no PDF and was not on the list.",
-  "oa_status": "unknown",
-  "oa_url": "",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "",
-  "publisher": "Oxford University Press"
  },
  {
   "id": 13913,
@@ -220637,7 +220282,8 @@
   "oa_host_type": "",
   "oa_license": "",
   "journal_clean": "",
-  "publisher": ""
+  "publisher": "",
+  "prior_false_dl": "ICES CM 2001/N:06 (record 600099, same authors) was sent; we need the 2005 JMBA paper"
  },
  {
   "id": 11183,
@@ -220668,24 +220314,6 @@
   "priority_group": 3,
   "last_status": "sr_sync_new",
   "notes": "Added by SR sync. PDF URL: ",
-  "oa_status": "unknown",
-  "oa_url": "",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "",
-  "publisher": ""
- },
- {
-  "id": 11185,
-  "literature_id": "36570",
-  "year": 2019,
-  "authors": "STECF (2019)",
-  "title": "Review of the implementation of the shark finning regulation and assessment of the impact of the 2009 EU action plan on sharks (STECF-19-17).",
-  "journal": "Publications Office of the European Union, Scientific, Technical and Economic Committee for Fisheries, Luxembourg, 2019, ISBN 978-92-76-11287-7",
-  "doi": "10.2760/487997",
-  "priority_group": 3,
-  "last_status": "sr_sync_new",
-  "notes": "Added by SR sync. PDF URL: https://op.europa.eu/en/publication-detail/-/publication/31b872de-329c-11ea-ba6e-01aa75ed71a1",
   "oa_status": "unknown",
   "oa_url": "",
   "oa_host_type": "",
@@ -221216,42 +220844,6 @@
   "publisher": ""
  },
  {
-  "id": 11221,
-  "literature_id": "35395",
-  "year": 2025,
-  "authors": "Vinyard, E.A. & Portnoy, D.S. & Driggers, W.B. .I.I.I. & Gelsleichter, J. & Hendon, J.M. & Higgs, J.M. & Natanson, L.J. & Frazier, B.S. (2025)",
-  "title": "Age and growth of spinner sharks, Carcharhinus brevipinna, in the western North Atlantic Ocean.",
-  "journal": "Environmental Biology of Fishes, 109(1), Article 17",
-  "doi": "10.1007/s10641-025-01772-x",
-  "priority_group": 3,
-  "last_status": "sr_sync_new",
-  "notes": "Added by SR sync. PDF URL: ",
-  "oa_status": "unknown",
-  "oa_url": "",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "",
-  "publisher": ""
- },
- {
-  "id": 11222,
-  "literature_id": "35110",
-  "year": 2025,
-  "authors": "Vázquez-Moreno, R.A. & Tripp-Valdez, A. & Galván-Magaña, F. & Elorriaga-Verplancken, F.R. & Klimley, A.P. & Delgado-Huertas, A. (2025)",
-  "title": "Trophic ecology of banded guitar ray Zapteryx exasperata (Jordan & Gilbert, 1880) during El Niño and The Blob in the Mexican Pacific.",
-  "journal": "Environmental Biology of Fishes, 108(11), 1717–1737",
-  "doi": "10.1007/s10641-025-01756-x",
-  "priority_group": 3,
-  "last_status": "sr_sync_new",
-  "notes": "Added by SR sync. PDF URL: ",
-  "oa_status": "unknown",
-  "oa_url": "",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "",
-  "publisher": ""
- },
- {
   "id": 11224,
   "literature_id": "6148",
   "year": 1998,
@@ -221504,24 +221096,6 @@
   "publisher": ""
  },
  {
-  "id": 13927,
-  "literature_id": "4558",
-  "year": 2002,
-  "authors": "Skomal, G.B. & Natanson, L.J. (2002)",
-  "title": "Age and growth of the blue shark, Prionace glauca, in the north atlantic ocean.",
-  "journal": "Colllective Volume of Scientifics Papers ICCAT",
-  "doi": "",
-  "priority_group": 3,
-  "last_status": "needs_pdf",
-  "notes": "Reopened 2026-11-17: in the corpus with no PDF and was not on the list.",
-  "oa_status": "unknown",
-  "oa_url": "",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "",
-  "publisher": ""
- },
- {
   "id": 13928,
   "literature_id": "4592",
   "year": 2001,
@@ -221756,60 +221330,6 @@
   "publisher": ""
  },
  {
-  "id": 13944,
-  "literature_id": "33774",
-  "year": 2024,
-  "authors": "Morata, A.Z.A. (2024)",
-  "title": "7 | Regional Overviews, Central America And The Caribbean, Grenada",
-  "journal": "In R.W. Jabado",
-  "doi": "10.59216/ssg.gsrsrc.2024",
-  "priority_group": 3,
-  "last_status": "needs_pdf",
-  "notes": "Reopened 2026-11-17: in the corpus with no PDF and was not on the list.",
-  "oa_status": "unknown",
-  "oa_url": "",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "",
-  "publisher": ""
- },
- {
-  "id": 13945,
-  "literature_id": "33783",
-  "year": 2024,
-  "authors": "Morata, A.Z.A. (2024)",
-  "title": "7 | Regional Overviews, Central America And The Caribbean, Saint Kitts and Nevis",
-  "journal": "In R.W. Jabado",
-  "doi": "10.59216/ssg.gsrsrc.2024",
-  "priority_group": 3,
-  "last_status": "needs_pdf",
-  "notes": "Reopened 2026-11-17: in the corpus with no PDF and was not on the list.",
-  "oa_status": "unknown",
-  "oa_url": "",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "",
-  "publisher": ""
- },
- {
-  "id": 13946,
-  "literature_id": "33784",
-  "year": 2024,
-  "authors": "Morata, A.Z.A. (2024)",
-  "title": "7 | Regional Overviews, Central America And The Caribbean, Saint Lucia",
-  "journal": "In R.W. Jabado",
-  "doi": "10.59216/ssg.gsrsrc.2024",
-  "priority_group": 3,
-  "last_status": "needs_pdf",
-  "notes": "Reopened 2026-11-17: in the corpus with no PDF and was not on the list.",
-  "oa_status": "unknown",
-  "oa_url": "",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "",
-  "publisher": ""
- },
- {
   "id": 13948,
   "literature_id": "34140",
   "year": 2018,
@@ -221853,24 +221373,6 @@
   "title": "Integrative taxonomy in action: a new genus of phyllobothriid tapeworms (Cestoda: Phyllobothriidea), with insights on potential transmission pathways and influences of environmental gradients on diversity patterns of the group.",
   "journal": "Zoological Journal of The Linnean Society",
   "doi": "10.1093/zoolinnean/zlaf039",
-  "priority_group": 3,
-  "last_status": "needs_pdf",
-  "notes": "Reopened 2026-11-17: in the corpus with no PDF and was not on the list.",
-  "oa_status": "unknown",
-  "oa_url": "",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "",
-  "publisher": ""
- },
- {
-  "id": 13952,
-  "literature_id": "36525",
-  "year": 2026,
-  "authors": "Delaval, A. & Bruvold, I.M. (2026)",
-  "title": "Contribution to the 2027 Norwegian Red List Assessment for Elasmobranch Fishes.",
-  "journal": "Rapport fra havforskningen, 2026-22, 43pp.",
-  "doi": "",
   "priority_group": 3,
   "last_status": "needs_pdf",
   "notes": "Reopened 2026-11-17: in the corpus with no PDF and was not on the list.",
@@ -222015,24 +221517,6 @@
   "title": "Landing of a Hammerhead shark Sphyma zygaena (Linnaeus) at Therkuvadi",
   "journal": "Marine Fisheries Information Service",
   "doi": "",
-  "priority_group": 3,
-  "last_status": "needs_pdf",
-  "notes": "Reopened 2026-11-17: in the corpus with no PDF and was not on the list.",
-  "oa_status": "unknown",
-  "oa_url": "",
-  "oa_host_type": "",
-  "oa_license": "",
-  "journal_clean": "",
-  "publisher": ""
- },
- {
-  "id": 13964,
-  "literature_id": "35871",
-  "year": 2026,
-  "authors": "Dias, H.N. & Aguiar-Santos, J. & Coelho, K.K.F. & De Brito, R.M.S. & Martins, A.P.B. & Sales, J.B.D. & Vasconcelos, O.L.S. & Nunes, J.L.S. (2026)",
-  "title": "First record of Rhinoptera brasiliensis (Myliobatiformes, Rhinopteridae) for the state of Maranhão, Brazilian Amazon Coast (vol 42, 49, 2026).",
-  "journal": "Thalassas, 42(2), Article 62",
-  "doi": "10.1007/s41208-026-01095-3",
   "priority_group": 3,
   "last_status": "needs_pdf",
   "notes": "Reopened 2026-11-17: in the corpus with no PDF and was not on the list.",
