@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use Shark Oracle, please cite it as below."
 type: software
+doi: "10.5281/zenodo.24731734"
 title: "Shark Oracle: an evidence-linked database of the global literature on sharks, rays, and chimaeras"
 abstract: >-
   Shark Oracle is an AI-assisted, evidence-linked index of the research literature on sharks,

@@ -6,7 +6,7 @@
 
 **A systematic review of the analytical techniques used across shark, ray, and chimaera research.**
 
-[![Code: Apache 2.0](https://img.shields.io/badge/Code-Apache%202.0-blue.svg)](LICENSE) [![Data and docs: CC BY 4.0](https://img.shields.io/badge/Data%20%26%20docs-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA)
+[![Code: Apache 2.0](https://img.shields.io/badge/Code-Apache%202.0-blue.svg)](LICENSE) [![Data and docs: CC BY 4.0](https://img.shields.io/badge/Data%20%26%20docs-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24731734.svg)](https://doi.org/10.5281/zenodo.24731734)
 
 ---
 
